@@ -2,7 +2,7 @@
 
 用于 **黑夜君临 · 基米律法整合包 2.8.1** 的 Windows x64 离线遗物配方工具。支持新建普通遗物和核心调律、按 ID 预览词条、从现有遗物复制模板，以及在备份后写入整合包自己的待导入队列。
 
-**[打开下载页](https://github.com/2933859070A/jx1/releases/tag/v2.8.1-sheet-compat)** · [详细使用说明](docs/usage.md) · [第三方声明](THIRD-PARTY-NOTICES.md)
+**[打开下载页](https://github.com/2933859070A/jx1/releases/tag/v2.8.1-sheet-compat)** · [常规遗物自制规则与配方示例](docs/relic-rules.md) · [详细使用说明](docs/usage.md) · [第三方声明](THIRD-PARTY-NOTICES.md)
 
 ## 界面截图
 
