@@ -1,6 +1,6 @@
 # 基米律法 2.8.1 遗物修改器 · 使用说明
 
-从 [GitHub Release](https://github.com/2933859070A/jx1/releases/latest) 下载 ZIP 并完整解压。只需要 Windows x64 与 [.NET 8 桌面运行时](https://dotnet.microsoft.com/download/dotnet/8.0)。**词条目录已内置经核对的 2.8.1 快照，无需安装 JimiRelicStudio，也无需本机整合包。** 本机若有正确的参考程序，会优先读取，标题处显示「本机」或「内置」。工具不启动参考程序，不需要联网。
+从 [GitHub Release](https://github.com/2933859070A/jx1/releases/latest) 下载 ZIP，**先把整个压缩包解压到一个文件夹，再运行里面的 `RelicEditor.exe`**（不要直接在压缩包里双击）。此便携版自带 .NET 运行时，因此不需要另外安装 .NET、JimiRelicStudio 或整合包；仅需 64 位 Windows 10/11。**词条目录已内置经核对的 2.8.1 快照**，本机若有正确的参考程序则优先读取，标题处会显示「本机」或「内置」。工具不启动参考程序，不需要联网。
 
 ## 编辑与附表对照
 

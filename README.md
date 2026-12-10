@@ -10,7 +10,7 @@
 
 ## 下载与使用
 
-1. 下载 Release 的 `jx1-nightreign-relic-editor-2.8.1-standalone-win-x64.zip`，完整解压。只需要 Windows x64 与 [.NET 8 桌面运行时](https://dotnet.microsoft.com/download/dotnet/8.0)。**不需要安装 JimiRelicStudio，也不需要整合包在本机**：程序内置经核对的 2.8.1 词条快照；本机若装有正确的参考程序则优先使用。
+1. 下载 Release 的 `jx1-nightreign-relic-editor-2.8.1-portable-win-x64.zip`，**把整个压缩包完整解压后再运行**。不需要安装 .NET、不需要安装 JimiRelicStudio，也不需要整合包在本机：程序自带运行时和经核对的 2.8.1 词条快照；本机若装有正确的参考程序则优先使用。仅需 64 位 Windows 10/11。
 2. 打开工具，填写词条并暂存。新增 **40 个**可转换的附表编号，并有 **294 个**编号能查看替代候选。相似候选需要手动确认，不会静默替换。原生词条及数值以整合包为准。
 3. 完全退出游戏后，选择「写入存档」并确认目标。工具先备份，再写入待导入配方；下次离线启动整合包时由游戏处理。也可以仅导出独立配方文件。
 
